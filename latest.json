@@ -1,15 +1,15 @@
 {
-    "version":  "5.4.1",
-    "notes":  "Your release notes here",
-    "pub_date":  "2026-11-30T17:15:55Z",
+    "version":  "5.4.2",
+    "notes":  "Updated error hndling and feedback messages UI",
+    "pub_date":  "2026-11-30T17:50:58Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOE1ER25abWE3VTFjMEVHblJwQnN0M2VDYnJyaXNkclFEdi9LQzBybTZhKzZ4Tno0RkxZSGNMTU5aaDU3dDh2aTg5WlVXazVqaHE2TVRkVHIwM01mckFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4NTYzCWZpbGU6Um9vem5hbWNoZWhfNS40LjFfeDY0LXNldHVwLmV4ZQpHNU5FTzE2WEtUUGNpYi92a0VzNlAxM3dzYVM4L2hvUTk1UXVqejVXWTg1LzZKN1FxNUU4Y3dVdHVQeHo4Z2Y1LzlMUW9kVVlsY083QlUycC9NSnJEdz09Cg==",
-                                             "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.1/Rooznamcheh_5.4.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOEpHR0h6NjdJKzVaaklQTzh4WW9ibVVPUkpQOGJaM1Z6T3RHdTRXNnd2bi9NSW51eEJvZThRajBpODlNU2w0SjhJby9TV2hZQTFUSFVVNzgyTmh6clFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYwOTEzCWZpbGU6Um9vem5hbWNoZWhfNS40LjJfeDY0LXNldHVwLmV4ZQpwZ2YwN1BVNUF2YVhrck02YWMzZ081U09EeEZDVWJRSkd3OENmZW53b2JoNE9QQjBGTEUzTm5wNHZobkNvY2Z4VEtIU0pzL0hPTGxTWFpQeWhkcy9CQT09Cg==",
+                                             "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.2/Rooznamcheh_5.4.2_x64-setup.exe"
                                          },
                       "windows-i686":  {
-                                           "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOEoyR1dJdkMxdUpkNloyR1pDenoxTk10Q1k5bGFFNWxQY2lORGhqODAvWlNtTkhmL3NUZkJqanpwSEdyZmViSzJtZkJhWDd0SGRsdE1WWlBVUmpOY2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4OTU1CWZpbGU6Um9vem5hbWNoZWhfNS40LjFfeDg2LXNldHVwLmV4ZQpIUjVyT2s2ZGJaMWZLd3pOU0R3SVhib2dvTFZRT3hXc3ljak0vQUhKSm5maE1qTEJ6NTVHTzlZSzVwMlhpY29OS01xN2xCV2JtT1BRSUJzSXo0SVRDUT09Cg==",
-                                           "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.1/Rooznamcheh_5.4.1_x86-setup.exe"
+                                           "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOERVSDlZbENpbEVJQ1pEWEdhd1J2Z2xzOXF2MlVBeFJ5N0hoSEhoejRzZFVJUEErc3NzWDl6b1F1L0xSQ3M5TGpjUU1zaGpWNFpqMnFrL1dvL3cvS1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYxMDU4CWZpbGU6Um9vem5hbWNoZWhfNS40LjJfeDg2LXNldHVwLmV4ZQpUUCtHTzBIdGJLQzdBbjZyOVFqcmRqZUV2ci8yYnZKTGFSZE9GRDBPKzhPc2psNGxvL2p1YjNQeDlSR0RoR04yNEpYTGNzRVUzeEhlM0IreGdiQ3VEQT09Cg==",
+                                           "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.2/Rooznamcheh_5.4.2_x86-setup.exe"
                                        }
                   }
 }
