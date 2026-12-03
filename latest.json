@@ -1,15 +1,15 @@
 {
-    "version":  "5.4.4",
-    "notes":  "بهبود مدیریت انبار و ثبت خریدها؛\nنمایش میانگین نرخ ارز در قیمت محصولات؛\nنمایش جزئیات قیمت خرید و نرخ ارز برای هر رکورد؛\nافزودن پیشنهاد خودکار نام محصولات خریداری‌شده همراه با موجودی فعلی و آخرین قیمت خرید؛\nامکان انتخاب سریع محصولات قبلی با کلیدهای جهت‌نما و Enter؛\nبهبود نمایش فهرست پیشنهادها برای جلوگیری از پوشیده‌شدن توسط سایر عناصر؛\nنمایش تاریخ و ساعت دقیق در سوابق؛\nبه‌روزرسانی کارت‌های آماری محصولات شامل موجودی فعلی، تعداد فروش، مجموع خریدها، آخرین قیمت خرید و آخرین قیمت فروش؛\nبهبود رابط کاربری و رفع مشکلات جزئی.",
-    "pub_date":  "2026-12-02T10:32:10Z",
+    "version":  "5.4.5",
+    "notes":  "رفع مشکل دریافت زمان معتبر از سرور؛\nبهبود بررسی اعتبار لایسنس و ساعت سیستم؛\nافزایش پایداری فرایند فعال‌سازی",
+    "pub_date":  "2026-12-03T22:04:09Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOER5Qm5FSHk1M1ZPb1U0aldPaCs5Rk04NlBhRWpQQXFtbDErbWN2S1NYSU1DT2l6d09mdTNvbmhWM2t0d1pNKzRUYnVMd2NxRHhZTGppY0ZqaWdTcmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA2ODYxCWZpbGU6Um9vem5hbWNoZWhfNS40LjRfeDY0LXNldHVwLmV4ZQptcUtuM005ckZaeVJtNVdraTdmMEZJSFoxUERMMjJxZzlvRGZMQ3h6NTU1TnlCUk5ocjhITUxiUG54RlhocC9Ed3JGQjE0WFpndUZrTW0xMnVYUlhDQT09Cg==",
-                                             "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.4/Rooznamcheh_5.4.4_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOExLSnVaZXJGZC94NHNzdGN5YUtrUmg1ZGxxVVFhWVV0ZU0yaTVxNzRjY1RONkFQYWdHRFU4eDhYVGNtTTJkNHFveXpsMjE3dVliSnlVRGFQT3NYcWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM1Mjc0CWZpbGU6Um9vem5hbWNoZWhfNS40LjVfeDY0LXNldHVwLmV4ZQpNWU9aS29aNWk1WjNrZ2VUOStkRC9qdEs5akkxR1d3ZnVSTThBTk1WaGVQOUY0UHZkUHFCWkM5RG45ODV0WWJ5MUpUMHVuS3Q0VUhSK3VFY3FraFpCZz09Cg==",
+                                             "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.5/Rooznamcheh_5.4.5_x64-setup.exe"
                                          },
                       "windows-i686":  {
-                                           "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOExpRmRkd05RMGJObXBXOVAyRFBVTVdCNGJGNDlTcUhzdFhpdU9mbExSYTFVU3o0b2xmcGZtU2JLZXo0Y3BsSmxPaTAyWEhwSkFhVGprNmdrNWFWN0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA3NTMwCWZpbGU6Um9vem5hbWNoZWhfNS40LjRfeDg2LXNldHVwLmV4ZQpqZGc4NGJJVm1Zd0dvMGFvdTEyMnRkclpQVUpxMkkxWTArbml1eitNbTdtaU5TeThlZHBBdjhOQTNlMUhmNXBxNTloMHU3V01TeGdibUw0MnhScERBUT09Cg==",
-                                           "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.4/Rooznamcheh_5.4.4_x86-setup.exe"
+                                           "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOE5hUFVLb3ZiTW5xSUZ0WFk4eHpmNUw2WWNGWnc3b3VKWG9PVmRCOTBnK1ptdHE1b3YzM3VQUDlXRGxJc3RqQzVCMUdubHZtTHcvcjUrQnRINEpUT2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM1NDQ5CWZpbGU6Um9vem5hbWNoZWhfNS40LjVfeDg2LXNldHVwLmV4ZQpqQmlTYlF3VmpTWW9TS0RNRXBXVmF1K1Y2Z215UHNWamtVT1V3aHJmbWo5bVJncUpnQTdpcy9NUFBxRmV4MktpL1FyQ2EvdDg4emRkdGgyY2ExcC9DUT09Cg==",
+                                           "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.5/Rooznamcheh_5.4.5_x86-setup.exe"
                                        }
                   }
 }
