@@ -1,15 +1,15 @@
 {
-    "version":  "5.4.5",
-    "notes":  "رفع مشکل دریافت زمان معتبر از سرور؛\nبهبود بررسی اعتبار لایسنس و ساعت سیستم؛\nافزایش پایداری فرایند فعال‌سازی",
-    "pub_date":  "2026-12-03T22:04:09Z",
+    "version":  "5.4.6",
+    "notes":  "بهبود سیستم اعتبارسنجی رمز عبور و پشتیبانی از ترکیب اختیاری حروف، اعداد و کاراکترهای مجاز؛ افزودن راهنمای میان‌برهای صفحه‌کلید؛ بهبود انیمیشن باز و بسته شدن بخش‌های راهنما و قرارگیری خودکار بخش بازشده در مرکز صفحه؛ بهبود تجربه کاربری.",
+    "pub_date":  "2026-12-05T18:22:28Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOExLSnVaZXJGZC94NHNzdGN5YUtrUmg1ZGxxVVFhWVV0ZU0yaTVxNzRjY1RONkFQYWdHRFU4eDhYVGNtTTJkNHFveXpsMjE3dVliSnlVRGFQT3NYcWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM1Mjc0CWZpbGU6Um9vem5hbWNoZWhfNS40LjVfeDY0LXNldHVwLmV4ZQpNWU9aS29aNWk1WjNrZ2VUOStkRC9qdEs5akkxR1d3ZnVSTThBTk1WaGVQOUY0UHZkUHFCWkM5RG45ODV0WWJ5MUpUMHVuS3Q0VUhSK3VFY3FraFpCZz09Cg==",
-                                             "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.5/Rooznamcheh_5.4.5_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOE1IWnJLbUcrZC9DWm1lS2tnZ05MUm9KRk00VUVBZTFtZHJjMWZSOFhlZDM4NkdYcWNZTnRHYkZPbU05VWxIeFo2MEFqZXhtVUdtYTR6NXBEM3lkWVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk0NzU0CWZpbGU6Um9vem5hbWNoZWhfNS40LjZfeDY0LXNldHVwLmV4ZQplVUxrN3k0czE1Vk5BZzIyUXdseVVUUUo5Q1BPQzhNaHIwTDlnZGtFQk93YVFFRG4wd3VkMzB4clVrRHFkZHcxTzRCUzJObVB5OTFYSmtjNWZUNjdEZz09Cg==",
+                                             "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.6/Rooznamcheh_5.4.6_x64-setup.exe"
                                          },
                       "windows-i686":  {
-                                           "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOE5hUFVLb3ZiTW5xSUZ0WFk4eHpmNUw2WWNGWnc3b3VKWG9PVmRCOTBnK1ptdHE1b3YzM3VQUDlXRGxJc3RqQzVCMUdubHZtTHcvcjUrQnRINEpUT2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM1NDQ5CWZpbGU6Um9vem5hbWNoZWhfNS40LjVfeDg2LXNldHVwLmV4ZQpqQmlTYlF3VmpTWW9TS0RNRXBXVmF1K1Y2Z215UHNWamtVT1V3aHJmbWo5bVJncUpnQTdpcy9NUFBxRmV4MktpL1FyQ2EvdDg4emRkdGgyY2ExcC9DUT09Cg==",
-                                           "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.5/Rooznamcheh_5.4.5_x86-setup.exe"
+                                           "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOE9BU2lDMXBBbkp4QXpLWDFGamo5ZmZsbmN5TE5pUnVoaFJhVzdyNDZUempJZzRYK3ZDdml0VjJzMnFSY0FuZlhWYVcrdlRoaTE2T3FDczlKS0JXNndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk0OTQ4CWZpbGU6Um9vem5hbWNoZWhfNS40LjZfeDg2LXNldHVwLmV4ZQpMMWwwNkJhbDgrWGhJTjMwRUM4Qm9ZVlovUzQyUmJ4clBpdnhLcStTL1A2bDRRWVRjL0p0dWNZRTZtV2c0cnZlcW11aEVpM2gyaEdrOVFFK040RXlCZz09Cg==",
+                                           "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.6/Rooznamcheh_5.4.6_x86-setup.exe"
                                        }
                   }
 }
