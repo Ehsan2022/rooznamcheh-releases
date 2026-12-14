@@ -1,15 +1,15 @@
 {
-    "version":  "5.4.7",
-    "notes":  "افزوده شدن اتصال ربات تلگرام به روزنامچه برای مشاهده آمار کسب‌وکار\nافزوده شدن قابلیت اتصال امن حساب تلگرام\nافزوده شدن همگام‌سازی خودکار آمار کسب‌وکار\nافزوده شدن مدیریت اتصال تلگرام در بخش تنظیمات\nقابلیت اتصال تلگرام فقط برای کاربران دارای طرح طلایی فعال است",
-    "pub_date":  "2026-12-10T11:18:09Z",
+    "version":  "5.4.8",
+    "notes":  "New version",
+    "pub_date":  "2026-12-14T22:22:14Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOEpwVUZsdS9wMnd6UUcrZFprUmZ5WVFoYzVBV3ZmYVBTWkZJdnlSVXZQVFhITVExMzZyVTY4T2ZIVWc0NjNrYlJBYkM1QmVjZnZ4eS9TSVhkWHdUNWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAxMjE5CWZpbGU6Um9vem5hbWNoZWhfNS40LjdfeDY0LXNldHVwLmV4ZQpIR24vR0hPb2NGRW4vbVhBUGVaV05HQ2FhUmo0NHIzNEpDV1ppSXVweTZqZlhaS3dFZThLaTB5Ny96eWw2SUxpdE16SDJjcElGUjdGWUJvTVZNaUJCQT09Cg==",
-                                             "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.7/Rooznamcheh_5.4.7_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOE55amJ0Z1Ird0luYXpsa3RUT2gyYWlIeVVWZ1JYZXY3aS80QUNBb3psdktkU1BTVnBqZzNkU2tvYVcwMlBvL2E5cGZUNlNNMjBjMnM0MmphZzBob0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjg2ODAxCWZpbGU6Um9vem5hbWNoZWhfNS40LjhfeDY0LXNldHVwLmV4ZQphY294cGh2b1JINUZRK1h3Tzh5N2doMUZxblFDYmcwNzVVYThFYWRveStXekt1aXcwT0FPOWltZnFSS3d5TDRPKyt1cHdieWhXQndSSjduWTBJVGZCdz09Cg==",
+                                             "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.8/Rooznamcheh_5.4.8_x64-setup.exe"
                                          },
                       "windows-i686":  {
-                                           "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOER0UG9ROVBjdFF2MmVLMUJycWRtbDBnTHRLSXRML3dXcUxhNGYwQjhWcTQyUCtHcEY1Z28xbkdOamlDZWQ5MEVrbERBZ3hUK2YzSmd4aS9Nc2FsaUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAxNDg5CWZpbGU6Um9vem5hbWNoZWhfNS40LjdfeDg2LXNldHVwLmV4ZQprRXpCUTF4VDhQaGo3U09STXRBaVlSVkFiMGFCS1RWUld3UmJ2bjhncjdlSkxremVpMDdVRnRLejN5NUw5UWd3OFJKUzQ3Z1VLMGprRytYMFFCSW9CQT09Cg==",
-                                           "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.7/Rooznamcheh_5.4.7_x86-setup.exe"
+                                           "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRGJyRVpDSlRtOFBxN0M1dHVLZS9Md1ZaTnYwRjlYMXM3bDFZT2lVREs1RVNPb2pFWmZnMXlKeW9pVy9zamtnQzFYNzB5QkVmSXhyZUpMOUtiaTJxbkdIRStndGFFc0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjg2OTM0CWZpbGU6Um9vem5hbWNoZWhfNS40LjhfeDg2LXNldHVwLmV4ZQo0U25zUFF4RFVGbDdnR0xqTWhFZWlPRlZ2NlpodUp3R3g0MVhKNnZSenVDR0hhOFJZQ25WT2MrTGxBdFF5aTIxN0c4anhmbWg0TnpzMGJYaEh2K2hCdz09Cg==",
+                                           "url":  "https://github.com/Ehsan2022/rooznamcheh-releases/releases/download/v5.4.8/Rooznamcheh_5.4.8_x86-setup.exe"
                                        }
                   }
 }
